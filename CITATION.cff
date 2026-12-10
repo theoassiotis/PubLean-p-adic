@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the paper and this formalisation when using the source."
+title: "Infinite p-adic random matrices and ergodic decomposition of p-adic Hua measures — Lean formalisation"
+type: software
+version: 0.1.0
+license: Apache-2.0
+authors:
+  - family-names: Assiotis
+    given-names: Theodoros
+references:
+  - type: article
+    title: "Infinite p-adic random matrices and ergodic decomposition of p-adic Hua measures"
+    authors:
+      - family-names: Assiotis
+        given-names: Theodoros
+    year: 2021
+    url: "https://arxiv.org/abs/2009.04762v2"

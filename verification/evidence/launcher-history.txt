@@ -1,0 +1,8 @@
+Linux 6.18.64
+Docker client 29.9.2, server 29.9.2
+Docker security options ["name=seccomp,profile=builtin","name=rootless","name=cgroupns"]
+Fresh project build began with no .lake/build. The pinned dependency trees were copied to the isolated checkout.
+The preliminary suite statuses were:
+comparator.json exit=0
+comparator-appendix.json exit=0
+The preliminary wrapper exited 2 after those statuses because its file was edited during execution: unexpected EOF while looking for a matching single quote.

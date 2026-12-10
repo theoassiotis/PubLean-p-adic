@@ -1,0 +1,873 @@
+{
+  "schema": 1,
+  "historical_check_date": "2026-12-05",
+  "lean_source_binding": [
+    {
+      "path": "LeanPadic.lean",
+      "executable_token_sha256": "d916905be8d60b29c4e2ce40883e7485bded90dab6116c5aeda193eae9d0f44a",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Asymptotic/Boundedness.lean",
+      "executable_token_sha256": "0ed9b1704d0f80d09b6a5e4e8f23cfd823f6a8378efa274c553aa42900073612",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Asymptotic/HuaDecomposition.lean",
+      "executable_token_sha256": "508db9b2bdd42555be502aa06658c9bec7e8068f6e6e46e7f8ffb48af43cc192",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Asymptotic/HuaRegularity.lean",
+      "executable_token_sha256": "990be677cc2e3ed2d248a26aa1dbf9d5a811517c50d1ac81460727cf02138c47",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Asymptotic/Identification.lean",
+      "executable_token_sha256": "f3fdb5dcd7de2515e6f9528ca8a4b9b528a161d90d3705f4d482e65049ccb869",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Asymptotic/InvariantBoundedness.lean",
+      "executable_token_sha256": "6f8ecceeeda31ccb7401c54e0c9de0b694db8b3d0b96174c9d4ad00ae7e5c1d4",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Asymptotic/InvariantDecomposition.lean",
+      "executable_token_sha256": "ee9d6db3cdd6a25d672cbc802cfdb57610764f9807a479d18f9ec9102d16eb9d",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Asymptotic/MonotoneLimit.lean",
+      "executable_token_sha256": "4e08ba941313954269c7d2023c9c58d8b2a2ea0d7af68cf854cd877affe40274",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Asymptotic/RegularSet.lean",
+      "executable_token_sha256": "a426c21d1cc6e8d615bfb48dab467359035785166031d7c27f7423a5dcf3d595",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Asymptotic/SpectrumInvariance.lean",
+      "executable_token_sha256": "9eb34b3fc1ed60501b2d53f8daa0fd752db6abebbda34a91a944b5a4c09ec315",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Asymptotic/Support.lean",
+      "executable_token_sha256": "1abab9f38d54c0e8da4e5d92c52e7d21ea8820595cb30a45b11faef12d637205",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Conventions.lean",
+      "executable_token_sha256": "015618e2c92db529984f052209e4c339d0a9b5b7d5cc15fabf3cbf0b0cb6daf8",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/Block.lean",
+      "executable_token_sha256": "a2c46e2b7f764d363984c5cfa835f91458802a289ac137ccad4de124631b8ab4",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/ColumnTransport.lean",
+      "executable_token_sha256": "94f0e7019955a8504aeadb192fd5dbeb92216b9aa78062ac322204b1a46f11f5",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/ConstantRatio.lean",
+      "executable_token_sha256": "73af152b39969d59f3be6c50f73791189e6a0c1f1ad9d33e995dcdf620df7d72",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/DiagonalFiber.lean",
+      "executable_token_sha256": "16ba8df8aa1dd0210742de9624cc6a781c315929658931eae19fa74943bc24ee",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/FiberIntegral.lean",
+      "executable_token_sha256": "354a50ac86d483b7670c8b457042087276522fa11b1aba039a67e9328b232d6f",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/Radial.lean",
+      "executable_token_sha256": "14eb84346bd9995dc402484f1a0b3336f27a0770008207e7e5015b97d8f50189",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/RadialCheck.lean",
+      "executable_token_sha256": "99f37528c1b4e085b220329d17085ae7b086814be31afb6498784ad3947993b6",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/RadialWeights.lean",
+      "executable_token_sha256": "0b8a89ef78c76083be25fc6920a15304f7a96edc10ac06ba644721a3817ef015",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/RadialWeightsCheck.lean",
+      "executable_token_sha256": "6ae2cb47a90a0aa7e42b3716584d2359f051cee64b5bb562e7a0a49925e8b74d",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/RectGamma.lean",
+      "executable_token_sha256": "f236e536154024a56f90f02b3a2d1a08dad82464d1b1d9fb98c88f505721c231",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/RectangularSmith.lean",
+      "executable_token_sha256": "9df2dc0a6985d414c392de628f4104e21762431573487d57e80a4025ce2292d8",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/RowTransport.lean",
+      "executable_token_sha256": "534d9a03e5cd88d37401bddf0da2998694ff6d885a6b38fb939eda06239288fa",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/SupportedDiagonal.lean",
+      "executable_token_sha256": "9a5e8ca8d7d25417bc66a2ca7e33316ecc55c7d10ffa9053d9f404411721ee4f",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Corner/VectorHaar.lean",
+      "executable_token_sha256": "175ed51de434a241ed45d3b255668691b6dde880ed2b1fcc90257e7b77117cc6",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Definitions.lean",
+      "executable_token_sha256": "f7f443573940d37ccfbb1ae1f07e9146a14e1e303a9116be8e2277d3f66097cd",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Draft/Statements.lean",
+      "executable_token_sha256": "eee4bb913a0ece9bd40a4aaee96f6cbdf4d5ff768cb95746e9c6159ba1ef0804",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/ColumnLaw.lean",
+      "executable_token_sha256": "b83b86a3d620c987f258115101ce659b961474cd2102ce3956230943f6f61441",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/CornerConsistency.lean",
+      "executable_token_sha256": "5bbb4e9084db705dab4424b574ca76f61d4a60af1d6818201c7faefcfffca502",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/JointColumns.lean",
+      "executable_token_sha256": "295355db5bd72b79b6b34357520a5b4fb92e326845e80cacccffb67dec754a15",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/NegativeColumns.lean",
+      "executable_token_sha256": "85e541def36a70055c20694772029f278997d19c42d421ade9df9cc7100754d1",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/NegativeLimit.lean",
+      "executable_token_sha256": "8d53bd867032bf203a0c0487d78dffbcda48bcb433925293b27492927852cce7",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/Normalization.lean",
+      "executable_token_sha256": "d9eb6382554842ead95066e76d64402e22c9882dc7135b4db9718f3c0edc676b",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/PartitionSums.lean",
+      "executable_token_sha256": "628aa2e39092572484735636421a0d7c8f52e3e9f3694ba04eb17ba39de3ad44",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/PositiveLimit.lean",
+      "executable_token_sha256": "3bf873dba64b8a92c406c9662afafdbdc4b511ce2bb3d4b3107c37af91621db1",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/Probability.lean",
+      "executable_token_sha256": "33228165d83833b452f0ac82a80c7c0bcee0ce589034bb3b1528f114945a6304",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/ProbabilityFromWeights.lean",
+      "executable_token_sha256": "d069a4c3c6d998959030872ea30e79fe7afb6d223e14f1afdd54f8836bdb8e45",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/SignedCoding.lean",
+      "executable_token_sha256": "767e4cf99fe28453ae6d7b031d51796e88474efb0f501caf753d6e472c5d9d2a",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/SignedNormalization.lean",
+      "executable_token_sha256": "2bd26537ca3edc4aa759450b4e597fe51af6b5a51a77f97aee43b650ea6801b3",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/SignedWeight.lean",
+      "executable_token_sha256": "3116b25c64ff184fcf5ed6613a85f7c3386ae28665fc302957fdc87a1c26604d",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/FiniteHua/SpectralEvents.lean",
+      "executable_token_sha256": "9a71bcb9054cbedeb40560d8ae65a94236a74bb0a507252fdfd2a333174d1982",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Haar/FiniteHuaInvariance.lean",
+      "executable_token_sha256": "2f4cecf8c9d6ea2d5f14469a002d42dd95f7c4dd800b49ada99e24718fe10e06",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Haar/FullRank.lean",
+      "executable_token_sha256": "611b5de16dae1752509c5d569c22f6b351b4c847b0fecbaae73f026b6a20ea43",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Haar/GLInvariance.lean",
+      "executable_token_sha256": "5fd3d50c0f1f626d2a2b7d85638940fb0a7943236f8fb17b6e99fa1fc80c942a",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Haar/GLNormalization.lean",
+      "executable_token_sha256": "d33775eea8078cf7008dd582ea29c22f201fe7f6927d179a514a90547182fb3b",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Haar/GammaDiagonal.lean",
+      "executable_token_sha256": "756cf5d4867ca0bf1424302b2b029bb44a7656ac9361c7d126d8dab591dafb35",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Haar/GammaInvariance.lean",
+      "executable_token_sha256": "2e7346e165ceda06c10590a25aa39038e2f384404eabd2df1404f5c668cd86dc",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Haar/HuaDensity.lean",
+      "executable_token_sha256": "e16674e85a5b9bda517cade4430b207787d4aa2db3bc42ad58be9d9ad03a5518",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Haar/IntegerCompatibility.lean",
+      "executable_token_sha256": "a462803d67f6e341010b9ce7dddb2de23029707dfb56de6e21be35ffb27c8d51",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Haar/MatrixInvariance.lean",
+      "executable_token_sha256": "e19337f3f5909ad6c9370ddafabf6e33d939ccf558c465c84feaaad12bbc56c9",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Haar/PolynomialNull.lean",
+      "executable_token_sha256": "2abc538a8ebae3581e34fcb2eb10f6a1f17d49947e609818d453e5490db70232",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Haar/Residue.lean",
+      "executable_token_sha256": "9f2e85565d5f7c53ac1a6284ada64dce8ee0c7b16f94ea9c3db8779f4eff88d6",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Haar/ScalarHua.lean",
+      "executable_token_sha256": "c8e7aa23f624fade393ead74ba125464f6e2ace5d7f492c44ba8aeb09e9c2c33",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Haar/ScalarScaling.lean",
+      "executable_token_sha256": "df55e7f854dfb05fb60fa71b954e8b25d81eb3efc2bd9cf9917341162693d8d9",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/HallLittlewood/Geometric.lean",
+      "executable_token_sha256": "82de6da5c32b764eda95406a36435d2523c949b4ff113bc96ef43ddc8ca992bd",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/HallLittlewood/Normalization.lean",
+      "executable_token_sha256": "f5397487d89deec0ec75dec2da528905ac8e8fa80a22abd3d5c881d6b13a2e86",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/HallLittlewood/Principal.lean",
+      "executable_token_sha256": "6a3938885a910693f5198481f3ae923f74c716e07ec1c82ae728e0989b9b70e4",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/Action.lean",
+      "executable_token_sha256": "0ee07ac27cce47cf172d6208034aca5199b4b847ee20447561cd0f54b5fe8d3a",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/BlockSwap.lean",
+      "executable_token_sha256": "e28cf0637d2e3c3826e53bb6eeb2385a3737996aaf3049ef2b1bdb4dfb23b452",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/BlockSwapCheck.lean",
+      "executable_token_sha256": "66dadeb63c69198342c431ad2c1923671cffd9a136063e78c0f2a3dbf5f5a090",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/BorelMixture.lean",
+      "executable_token_sha256": "6dc5ddf85ccb529ba1705af55c8a1584a39c08a022c8afd8437c6745853351f7",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/Boundary.lean",
+      "executable_token_sha256": "4de8da34bdd301cef9ac90c369dcd53f4ea125cfb82df15d174c37cf3f82540f",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/BoundedSpectrum.lean",
+      "executable_token_sha256": "862c392383fbc87d941f871cbfd58a69d64b880cba0818bf1f03c37fe801a509",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ClassificationTopology.lean",
+      "executable_token_sha256": "3a507441d2b07233163df131ab8ad40e652c079b42722c2ad25903290d48fd8a",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ClassificationTopologyCheck.lean",
+      "executable_token_sha256": "22274615656f5ac98a5cb3635733c3034c117df25404ea18907cf31e2824f13d",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/CompactGL.lean",
+      "executable_token_sha256": "f22424971f0bd11d2608c30e7fce49cd13638b45ee46d828db2b54fb2730cad1",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ConsistencyReduction.lean",
+      "executable_token_sha256": "1f0565f568ef94f59d06d8001444a1dc1fead82ff9bfbce6f93cbab32cab6862",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/Construction.lean",
+      "executable_token_sha256": "7642b9672240f85f76ee57a787d96c3479a39a45be6141bc2facc661043eb364",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/CornerWeakConvergence.lean",
+      "executable_token_sha256": "cab97a5d1e5c3378d59ee15abbf79ccd3417c22bf8b328663a419579d947f523",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/DecompositionUniqueness.lean",
+      "executable_token_sha256": "a5ec36789b36b7012d0164acd8195610d9e913b339bc8ba12b7c7a7c6a953b69",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ErgodicClassification.lean",
+      "executable_token_sha256": "9e242eda44daa08b05cb756ab6b2c0c1fe6ed7f6e1a05a4e1757f5527a1795d2",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ErgodicOrbitalLimit.lean",
+      "executable_token_sha256": "f1dc00961bff5b49f1f47a467291eea92fd725cfd8c1beb57f7049f9f85b3a44",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/Ergodicity.lean",
+      "executable_token_sha256": "285b55823720bee7f46c7c8481478c82ece26364a859f25682a526bd26ac43bf",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/FiniteSpectrumLaw.lean",
+      "executable_token_sha256": "1b6c24968a5016c94a033cc8cb238b7b5f55e6a42464cc4deb68e867b1a0ee21",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/FiniteTailContinuity.lean",
+      "executable_token_sha256": "a0277086a4dcd4037f9153d7a99d5c1f3f1c0abbeca5ddb8bf9867e2ac06ef8c",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/FiniteTailContinuityCheck.lean",
+      "executable_token_sha256": "4d66fc6d492ac0623f46958f5374f0d56705e1c51f64e4562eeec262218e6add",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/GLFrameLaw.lean",
+      "executable_token_sha256": "2e2b351454808f391bcc36f54dc5c2585fb3bb13cab384a3f29dc4ddb0aabd2c",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/HaarFrames.lean",
+      "executable_token_sha256": "ec872a18b5f14faa7317a872e2591f3933d66d8e32693bb447a14f74baac930f",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/HaarFramesCheck.lean",
+      "executable_token_sha256": "e622060d6cdc66cbf70e5bb25cea0c3fc755e2f21000978e598682efb00ca7d8",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/HuaMeasure.lean",
+      "executable_token_sha256": "61018637b155f09d7bae725eaa7ca5050c830360d5d262ac1838f7408dd80c55",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/Indecomposable.lean",
+      "executable_token_sha256": "accbf1be5f202fa2d59a163e6acc00e5399e2cb9c7a00333e664bf2934d56d0a",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/IndecomposableCheck.lean",
+      "executable_token_sha256": "d6989dbe3fdd8486a4b28ac950122eac4c8bb813c1549e70e85c8610822ba435",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/Kernel.lean",
+      "executable_token_sha256": "989df65ad5406d3e08a03c642f5ccc6bcb3a65460585cc78da4d0e46e2950e28",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/Measurability.lean",
+      "executable_token_sha256": "3c3ec95ea30c065bba088b19e0e2b06686dcc63d554e57338d763c8e7174d170",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/NoiseAction.lean",
+      "executable_token_sha256": "290746318208a8698f52dbd6cd2d988a8ab267a190593a8e3cd5685f57e9c375",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/NoiseHaar.lean",
+      "executable_token_sha256": "01612d048e53d1ea5d2a9936fbbd9cdaac5a01b9fce62bfcd9948168abf72fd1",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/OrbitalConvergence.lean",
+      "executable_token_sha256": "d168357bc259b7daa19444f5e4f997f000f3a7493ae658904bbc0be367d96868",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/OrbitalConvergenceReverse.lean",
+      "executable_token_sha256": "0dbe4b26b74b701c1d0e1c92b4249df88d0f28b3d8d47edb984cf9988fc68430",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/OrbitalIidComparison.lean",
+      "executable_token_sha256": "e1729e8c14ed1625ea8b940f7bf9acf39f2e679d8f0b42ace05037d7462469a4",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/OrbitalIidComparisonTransforms.lean",
+      "executable_token_sha256": "3446c629f0322e79ade97054ac61f40d386f941c1a5cd98e09bd8676cf004fee",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/OrbitalMeasure.lean",
+      "executable_token_sha256": "dc56d0753b5e465dfdd7b97aa66a75421eed1bba4dc90e68a6b3e8554458c784",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/OrbitalMeasureAction.lean",
+      "executable_token_sha256": "3adad4f2eb0b20253f839126da403cca55a84847ac6491a23691b0a3bf1496a5",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/OrbitalMixture.lean",
+      "executable_token_sha256": "5476ef075cfbdf1c796a3a8f05062b5e677241b54c7021cb1e0fca1df016ee3b",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/OrbitalMixtureConvergence.lean",
+      "executable_token_sha256": "6b45d6e91d9e2b941ac1e8e57401092bedcece4dba028008ddc43808977b884a",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/OrbitalMixtureProjection.lean",
+      "executable_token_sha256": "c8ee92391b2faacdb4a263c73d623f5e90188e93d90134d148002a6d18551522",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/OrbitalScalarBound.lean",
+      "executable_token_sha256": "c27eb757ba187bcc92c5e89dca0275515053a31cadc52c3c2153e35f669b77ee",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ParameterCompactness.lean",
+      "executable_token_sha256": "b48e195605c006d5c086d3b0fc52403ab2c9eba60ae9a72fb37a5ad13f0897df",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ParameterCompactnessCheck.lean",
+      "executable_token_sha256": "6bd71ea1601e74e2fa6c8a6c7af009fc432409195ac01ba296b8a3e163ec418b",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ParameterContinuity.lean",
+      "executable_token_sha256": "099adc37928b74f6ce225edd9776553a4762fb38fe129f2bee1927553cad3126",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ParameterContinuityCheck.lean",
+      "executable_token_sha256": "5769daf8025d5c03fb05b73c3553dc03bd37459f4fc2104497b81ea6cf18e80a",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ParameterLawBoundedness.lean",
+      "executable_token_sha256": "b29164a0ec510f2c4c2f42b3a430c7d857528536e6daaadba83bf439105d49d8",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ParameterRecovery.lean",
+      "executable_token_sha256": "00489fb1cdaaa19aa1c76f911b81369ce8418ddb31323fb85435e9774188c330",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/PartitionOrbitalLimit.lean",
+      "executable_token_sha256": "ff0a2c752254f23fd9b4c1bd5c288ae4f955fd0033a7d8140a36602cfbca3ce4",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/PartitionOrbitalLimitBlocks.lean",
+      "executable_token_sha256": "03999008b4c79d0fae92b3e6da7988dc82d61195369dee40fc2388cd927e16a9",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/PartitionOrbitalLimitEvents.lean",
+      "executable_token_sha256": "24a080489265d0d0ae8a05dd21e7e973d21fcff19c1f974556393480e980cb0f",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/PartitionOrbitalLimitNoise.lean",
+      "executable_token_sha256": "e9b6fe61be334d4a778d52e207518c53cdde14df37d07a86f586637375a3ee67",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/PartitionOrbitalLimitPrefix.lean",
+      "executable_token_sha256": "9d3ff12091ed8bf79f8d312e59fca7feb19f089f89207d020c9b2f3d00cc1397",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/PositiveSpectrum.lean",
+      "executable_token_sha256": "8e8ae66c373eceaab634829027757b79b2eeae24007df0f24a2cd2178d909cdc",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/PositiveSpectrumCheck.lean",
+      "executable_token_sha256": "5d0f94cf9269a71c210aab3256b3b3fc628eee6645ac893cca4878677cbf68af",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/PrimitiveFrames.lean",
+      "executable_token_sha256": "a4b7b99013f3cf30fb131f388510b120423ba878790aa140098ad96a2edd0daa",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ProductZeroOne.lean",
+      "executable_token_sha256": "3a4c16bebbc15a1769ea9c315a96b06dca59e02d11892476c4e47433919bb1fb",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/RankOneAbsorption.lean",
+      "executable_token_sha256": "2c8ef3a21ec35519ebd25f1728bf429ba8741f62260c45eee315d481aa8338bf",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/RankOneLimit.lean",
+      "executable_token_sha256": "a796f2194a5e1b940d506b7f8bdf20b3c39723e0c56f0a8ebe3398a755bbd7b7",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/RankOneLimitConvergence.lean",
+      "executable_token_sha256": "0223fc924b2460a1c667f2d577c5f4902b4ed0d163707760092d62a11e2b1960",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/RankOneLimitNoise.lean",
+      "executable_token_sha256": "0a983e89ca81158ab0c7a901aca1a080b499dd591d8c5f8b288fbde32c88fbcb",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/Series.lean",
+      "executable_token_sha256": "d3dcfba63df61413d973f6028c892d9f19a32615bebf9df588a7ad28185c8f97",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/TailSpectrum.lean",
+      "executable_token_sha256": "c6d518f238fca0e15dbb9eb257368967c1e6800c9a732db23aca44203ad5fded",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/TailSpectrumCheck.lean",
+      "executable_token_sha256": "7e203c3111c802b20f9171204512df2fd1940e7e478a98d8e93b18c90fcff029",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ThresholdBoundary.lean",
+      "executable_token_sha256": "6748dc92f20c5e0fd7737b8822c1e5e5fdd1803bce2d8ba4fba3860661797725",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ThresholdBoundaryCheck.lean",
+      "executable_token_sha256": "a215ba7026ee756ff3fa7b52d1277f87b4204768b369efc4a089160a3ac9e0ec",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ThresholdSpectrum.lean",
+      "executable_token_sha256": "3dba77007c66c51b46af50359e26e20091bccba545ee8236d381e54b9acf9c63",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/ThresholdSpectrumCheck.lean",
+      "executable_token_sha256": "d059bde54eba8864a7a805161feb6e1488d82ce308775e609d9ec97f1c30197d",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/Transpose.lean",
+      "executable_token_sha256": "b23a81e36b7c20db138ee5ecd31a805563d3915e16bd52b02cdc0851df43c7a4",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/TransposeCheck.lean",
+      "executable_token_sha256": "0ee7dff383e4dbea5b6c91b8aa8a37e0ddeb4ac37d47d7aed1a07ceb33a8eefe",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Infinite/Uniqueness.lean",
+      "executable_token_sha256": "e7494471b28f1b9ed211043768c24426bacff79654d081ce50a9994903473f14",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Markov/ExplicitMeasure.lean",
+      "executable_token_sha256": "e592e31b1ba6ec8f0122fe9ab441707b6f7112299860b1b5af9f64f7965224a5",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Markov/Initial.lean",
+      "executable_token_sha256": "2470485b47a3e3092944e976881d4c9990ff438962f3c2bd65b9e2e5778efac2",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Markov/Kernel.lean",
+      "executable_token_sha256": "1738f24bdc576444e73dbbfec8d2c3034e946c140acf6bad6779097de6678ae8",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Markov/PartitionLaw.lean",
+      "executable_token_sha256": "026ea15e68d045141c9f99ff4a216b0c3eb7752b4bc054af3aeebd6d1b2b4dbe",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Markov/PathChain.lean",
+      "executable_token_sha256": "ddfa8fd4eee42612ed3acd42ee0997a17277ae4292dfda0e7ec1556363111913",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Markov/Probability.lean",
+      "executable_token_sha256": "3c3ecce09089704e82be67ae68cf14daa661501f16722c6aa49000b166cc75db",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Partition/Coding.lean",
+      "executable_token_sha256": "9cd3fafa63343873b88d45d58009c5e22962ba55611d055b9d28c136e770ad8a",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Partition/FiniteSpectrum.lean",
+      "executable_token_sha256": "e2d2eae74406f1c5f5be81f38f79c7543c88b0bce11740822fa1b8b134c982aa",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Partition/Identity.lean",
+      "executable_token_sha256": "7ea360bea016ce25f17d406900681432fb459b60d04ac2cb244422a5e56adfff",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Partition/MarkovPath.lean",
+      "executable_token_sha256": "497c4487d166d3369eaad0019aaab37ff4ea5db20e1eb0e2bee8ea394b9a8ab6",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Partition/NegativePath.lean",
+      "executable_token_sha256": "c839b492c9a05ef8a382781d1d5e0780e90daf581f9af0bfa09ddf8afc7fa950",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Partition/Stability.lean",
+      "executable_token_sha256": "db08264c7fc497c4792490d5d87c07af306b2c3c72b9d36b5a4fbd1d6ac1030c",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/QSeries.lean",
+      "executable_token_sha256": "90a8035f382ce03fd6f721e647408cdfa474eb3d683580edc906cc6cb7538955",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/ConstantLaw.lean",
+      "executable_token_sha256": "b86ee0f7ec45bd7c39782571394a3cce9638be1d1e0abd718ccb1424696c6fe7",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/Counts.lean",
+      "executable_token_sha256": "5e9514cf8fb9771fad7d75245425763640833d22a18933c30fcfe35efa773b7f",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/DoubleCoset.lean",
+      "executable_token_sha256": "3d77b090d6a44e7d97116c40b13c75bd85a8bf768b92c59611d400e8ad7445a9",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/Existence.lean",
+      "executable_token_sha256": "b467f76d7aa1c85b835873ffee7ff3d29aa6838c7df7c32a4a0db93a4d5d66fa",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/FiniteIndexCount.lean",
+      "executable_token_sha256": "126b42f3acf15c5f98101a72e70e971362e2d0fdbdcdc2580c60e3be0d49feca",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/FiniteLaw.lean",
+      "executable_token_sha256": "ef2c63f37c6a51f2e101996cfc97e55348875f4f41f670065a3710faf6e02174",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/FrameIsometry.lean",
+      "executable_token_sha256": "84f2de2783dc5e7f884cc26fde31f6ce8d7b4e34c826a9ac9f738227e709c2a1",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/HuaStrata.lean",
+      "executable_token_sha256": "5ce0ee8005915e86794198c0137c1b01e198b042831b16a5269bd9296b137e37",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/IndexExponent.lean",
+      "executable_token_sha256": "0ed05b36faebe4bb9fa38f0e9990161eaaf301f329c56cfba8a8711466dec835",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/IndexReduction.lean",
+      "executable_token_sha256": "56a79006aeb6a1f9ec2165422e7a6a95d9c26919f934377b3c07cd2eeffe6620",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/IntegerCoding.lean",
+      "executable_token_sha256": "3f011f06408c5570d1babf8f0a9bc09156c6dca18027cb244ac713b9164dc25b",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/IntegralPerturbation.lean",
+      "executable_token_sha256": "42767da470620cf967ab74f12470cdb5f5867f1792d1cf1315a1e959fa0e5011",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/Interlacing.lean",
+      "executable_token_sha256": "993ee6c929e9e15c6e928bb2b487320af7ddd02bb52fdff0071d688ef8e087e3",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/LawReduction.lean",
+      "executable_token_sha256": "515dad32ac608328474b73f90b1521dbc32c7c5da2aed3fbc114e04b258a9a5b",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/NormalForm.lean",
+      "executable_token_sha256": "22869680985246123a87ac32e2b5b2d3e4d77fff60531586b1f911eb09e29c45",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/Numbers.lean",
+      "executable_token_sha256": "f49e7d3d2308ad3492633a16c915c9202fb0d43f6d1a062e8cd68c340bebf210",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/OrbitVolume.lean",
+      "executable_token_sha256": "2ab04b43b5d1b4fd406077adebfd8d4cf47a08aef1fea8af169076d2c55b9b3b",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/ParabolicCount.lean",
+      "executable_token_sha256": "97c9cb4c611b00e010ecd2cda272e283daa5791a955b3c4c640736226d3fe567",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/RankPerturbation.lean",
+      "executable_token_sha256": "af1a27ae9ab5798272bf48a5c10c30925d5fa148c35f389008cbdd0d06b3b35c",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/ReductionSurjectivity.lean",
+      "executable_token_sha256": "550142a6833f1bef6afccd4a576db0ba82950ad32e13cd81d61deb21672b52dd",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/ResidueBlocks.lean",
+      "executable_token_sha256": "fc6df15beba385c7ac9f8e2996e64e09c4afb765a083053926c0ed5e773dc5ce",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/Scalar.lean",
+      "executable_token_sha256": "98d6ac338cb84b05645d794298ef1048299b8433461c55cac55cfd1a96391fc9",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/ScalarOrbit.lean",
+      "executable_token_sha256": "cbe249eb9d8ed67e0a2c1d68783431b53830ba2c9a4e472ec92195c9f6c1a326",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/Scaling.lean",
+      "executable_token_sha256": "1f5a5c0f323574f419950ec7d2a42eeb979d046dae35c2848f262ab0fd4ed98d",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/StabilizerCount.lean",
+      "executable_token_sha256": "ed9d22551ece2a13ead7ea5a6b3724a2845a09ab691435d12323f9e3cfba0b90",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/Strata.lean",
+      "executable_token_sha256": "3c7f47a061b7d37411dbb2631142b0f2832a43e3476e8025f537a40a7fe868e0",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "LeanPadic/Singular/Uniqueness.lean",
+      "executable_token_sha256": "31cdf794ab5ab5b6b86846a438dc2c33caab1e797f8eb5add1dc4cef21a96453",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "comparators/PadicComparator/Appendix/Challenge.lean",
+      "executable_token_sha256": "8fe58a872373a698181bccad88bdfd0c859582766e1888004e357ed49a292325",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "comparators/PadicComparator/Appendix/Solution.lean",
+      "executable_token_sha256": "cc98c5a95074ac0b530e4fabe669d9fd0f54abb1132db4c3b745887d131b8762",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "comparators/PadicComparator/Challenge.lean",
+      "executable_token_sha256": "09cfb598488441c4385d31c349ef207ec35c740a813ed57793393e58f0c68eee",
+      "historical_match": "identical executable tokens; comments may differ"
+    },
+    {
+      "path": "comparators/PadicComparator/Solution.lean",
+      "executable_token_sha256": "33a402d0838ed974a67413216726adec67b61f9947c8e0c0ae2267b81fe417ce",
+      "historical_match": "identical executable tokens; comments may differ"
+    }
+  ],
+  "exact_inputs": [
+    "lean-toolchain",
+    "lake-manifest.json",
+    "comparators/comparator.json",
+    "comparators/comparator-appendix.json"
+  ],
+  "packaging_adaptations": [
+    "Comparator files moved beneath comparators; Lake srcDir points there. Module names are retained.",
+    "Comments edited without changing executable tokens.",
+    "Launch scripts use package-relative paths and content identifiers."
+  ],
+  "scope": "Historical kernel and comparator verdicts cover the executable source contracts at the preserved pins. The relocated package has no fresh compiled verification.",
+  "earlier_source_binding": {
+    "date": "2026-11-16",
+    "matched_lean_source_files": 166,
+    "method": "Historical per-file byte hashes matched the inputs whose executable tokens are preserved in this package."
+  }
+}

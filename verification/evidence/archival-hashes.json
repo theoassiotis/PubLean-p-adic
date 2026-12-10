@@ -1,0 +1,39 @@
+{
+  "clean-build.txt": {
+    "sha256": "5d0e7801f0c38a1fc461c9579b4a5be10c7f0ab7ca065015d903df45573d86fb",
+    "transformation": "verbatim selected historical log"
+  },
+  "main-comparator.txt": {
+    "sha256": "c5866141413d554ea5d0fa67c6432349218f96ea1cec2e5f0eccbabe0f796b41",
+    "transformation": "verbatim selected historical log"
+  },
+  "auxiliary-comparator.txt": {
+    "sha256": "200cdcb6fbbe16470e0fdfda8bcbe868226cc413899d07c71fce65708c3287fa",
+    "transformation": "verbatim selected historical log"
+  },
+  "main-status.txt": {
+    "sha256": "d39e7c84df2ff6d1326b1284544f9d0c00c42466216a9e4b116dfcced6c08268",
+    "transformation": "verbatim selected historical log"
+  },
+  "auxiliary-status.txt": {
+    "sha256": "98671a9d107e708aef321555e156cc19bbf6dcafbe470f72250371bb055141f9",
+    "transformation": "verbatim selected historical log"
+  },
+  "launcher-status.txt": {
+    "sha256": "ab44eba8c6539248b35e79fab1f70e2ae25d08bbefb9bd8f2e6e1af66ede2416",
+    "transformation": "verbatim selected historical log"
+  },
+  "launcher-history.txt": {
+    "original_raw_sha256": "dc9f13fcd4000479529e6c74caec151b07d7e22b63c8e32832dc0fa0b907378c",
+    "published_sha256": "fc2d5797e48ad161c1b07b497bb10bcc7b3959edd4b3509cedb238cf1b8cd86f",
+    "transformation": "Removed one non-mathematical revision line. Other launcher outcomes and environment facts retained."
+  },
+  "axioms.txt": {
+    "sha256": "aa5d59235e8bff59daa1c576b015a934e606c0ea300d7d50eed97cb234c6f47e",
+    "transformation": "verbatim selected historical log"
+  },
+  "kernel-replay.txt": {
+    "sha256": "963f60de60229d68c15db21b0206d5252337861febcf83dfbb837748858e94e8",
+    "transformation": "verbatim selected historical log"
+  }
+}

@@ -1,0 +1,37 @@
+Sandboxed Lake Comparator on CPUs 0,1
+bubblewrap 0.12.0
+bubblewrap	0.12.0-1~deb13u1
+ca-certificates	20250419+deb13u1
+git	1:2.47.3-0+deb13u1
+python3	3.13.5-1
+zstd	1.5.7+dfsg-1+deb13u1
+Resolving dependencies
+Building PadicComparator.Appendix.Challenge
+⚠ [3379/3379] Built PadicComparator.Appendix.Challenge (1.8s)
+warning: PadicComparator/Appendix/Challenge.lean:32:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:36:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:49:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:58:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:63:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:68:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:73:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:80:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:85:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:88:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:92:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:98:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:105:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:110:8: declaration uses `sorry`
+warning: PadicComparator/Appendix/Challenge.lean:116:8: declaration uses `sorry`
+Build completed successfully (3379 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PadicHua.ComparatorTargets.bottomSpectrumNull, PadicHua.ComparatorTargets.signedSpectrumWeight, PadicHua.ComparatorTargets.jointFiniteHistories, PadicHua.ComparatorTargets.nonnegativeStartFactor, PadicHua.ComparatorTargets.nonpositiveStartFactor, PadicHua.ComparatorTargets.positiveColumnsStable, PadicHua.ComparatorTargets.positiveMultiplicitiesStable, PadicHua.ComparatorTargets.fixedOrbitalLimit, PadicHua.ComparatorTargets.regularSupport, PadicHua.ComparatorTargets.limitingSpectrumPushforward, PadicHua.ComparatorTargets.check_integerSpectrum_positive_weighted_multiplicity, PadicHua.ComparatorTargets.check_integerSpectrum_negative_weighted_multiplicity, PadicHua.ComparatorTargets.check_integerSpectrum_positive_mass_signed, PadicHua.ComparatorTargets.positiveCountWeakLimit, PadicHua.ComparatorTargets.indecomposability, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, PadicHua.ComparatorTargets.checked_finiteJointColumnInitialWeight, PadicHua.ComparatorTargets.checked_finiteJointSourcePiWeight] from PadicComparator.Appendix.Challenge
+Building PadicComparator.Appendix.Solution
+✔ [3427/3427] Built PadicComparator.Appendix.Solution (1.7s)
+Build completed successfully (3427 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PadicHua.ComparatorTargets.bottomSpectrumNull, PadicHua.ComparatorTargets.signedSpectrumWeight, PadicHua.ComparatorTargets.jointFiniteHistories, PadicHua.ComparatorTargets.nonnegativeStartFactor, PadicHua.ComparatorTargets.nonpositiveStartFactor, PadicHua.ComparatorTargets.positiveColumnsStable, PadicHua.ComparatorTargets.positiveMultiplicitiesStable, PadicHua.ComparatorTargets.fixedOrbitalLimit, PadicHua.ComparatorTargets.regularSupport, PadicHua.ComparatorTargets.limitingSpectrumPushforward, PadicHua.ComparatorTargets.check_integerSpectrum_positive_weighted_multiplicity, PadicHua.ComparatorTargets.check_integerSpectrum_negative_weighted_multiplicity, PadicHua.ComparatorTargets.check_integerSpectrum_positive_mass_signed, PadicHua.ComparatorTargets.positiveCountWeakLimit, PadicHua.ComparatorTargets.indecomposability, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, PadicHua.ComparatorTargets.checked_finiteJointColumnInitialWeight, PadicHua.ComparatorTargets.checked_finiteJointSourcePiWeight] from PadicComparator.Appendix.Solution
+Running lean4lean kernel on solution
+checked 53372 declarations
+lean4lean kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

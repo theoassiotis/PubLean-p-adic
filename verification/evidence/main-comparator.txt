@@ -1,0 +1,53 @@
+Sandboxed Lake Comparator on CPUs 0,1
+bubblewrap 0.12.0
+bubblewrap	0.12.0-1~deb13u1
+ca-certificates	20250419+deb13u1
+git	1:2.47.3-0+deb13u1
+python3	3.13.5-1
+zstd	1.5.7+dfsg-1+deb13u1
+Resolving dependencies
+Building PadicComparator.Challenge
+⚠ [3221/3221] Built PadicComparator.Challenge (1.8s)
+warning: PadicComparator/Challenge.lean:15:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:18:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:21:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:26:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:29:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:34:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:37:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:42:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:48:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:51:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:56:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:59:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:63:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:67:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:70:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:75:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:79:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:82:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:85:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:90:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:94:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:98:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:102:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:106:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:113:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:119:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:126:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:130:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:145:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:149:8: declaration uses `sorry`
+warning: PadicComparator/Challenge.lean:157:8: declaration uses `sorry`
+Build completed successfully (3221 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PadicHua.ComparatorTargets.normConvention, PadicHua.ComparatorTargets.additiveHaarNormalization, PadicHua.ComparatorTargets.integerHaarCompatibility, PadicHua.ComparatorTargets.multiplicativeHaarNormalization, PadicHua.ComparatorTargets.multiplicativeHaarInvariant, PadicHua.ComparatorTargets.tailExponentIsLimit, PadicHua.ComparatorTargets.pochhammerConvergesPositive, PadicHua.ComparatorTargets.partitionCoding, PadicHua.ComparatorTargets.singularNumbersExistUnique, PadicHua.ComparatorTargets.gammaMatchesDefinition14, PadicHua.ComparatorTargets.finiteHuaProbability, PadicHua.ComparatorTargets.finiteHuaFullRank, PadicHua.ComparatorTargets.finiteHuaInvariant, PadicHua.ComparatorTargets.singularStrataMeasurable, PadicHua.ComparatorTargets.finiteSingularLaw31, PadicHua.ComparatorTargets.finiteHuaConsistency, PadicHua.ComparatorTargets.infiniteHuaExistsUnique, PadicHua.ComparatorTargets.infiniteHuaInvariant, PadicHua.ComparatorTargets.ergodicSeriesConverges, PadicHua.ComparatorTargets.ergodicLawMeasurable, PadicHua.ComparatorTargets.classification, PadicHua.ComparatorTargets.decompositionExistsUnique, PadicHua.ComparatorTargets.invariantDecompositionExistsUnique, PadicHua.ComparatorTargets.asymptoticDecomposition, PadicHua.ComparatorTargets.markovNormalizations, PadicHua.ComparatorTargets.markovCylinderLaw, PadicHua.ComparatorTargets.partitionNormalization, PadicHua.ComparatorTargets.theorem18, PadicHua.ComparatorTargets.fulmanIdentification, PadicHua.ComparatorTargets.hallLittlewoodIdentification, PadicHua.ComparatorTargets.lemma32PartitionIdentity, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from PadicComparator.Challenge
+Building PadicComparator.Solution
+✔ [3427/3427] Built PadicComparator.Solution (1.7s)
+Build completed successfully (3427 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PadicHua.ComparatorTargets.normConvention, PadicHua.ComparatorTargets.additiveHaarNormalization, PadicHua.ComparatorTargets.integerHaarCompatibility, PadicHua.ComparatorTargets.multiplicativeHaarNormalization, PadicHua.ComparatorTargets.multiplicativeHaarInvariant, PadicHua.ComparatorTargets.tailExponentIsLimit, PadicHua.ComparatorTargets.pochhammerConvergesPositive, PadicHua.ComparatorTargets.partitionCoding, PadicHua.ComparatorTargets.singularNumbersExistUnique, PadicHua.ComparatorTargets.gammaMatchesDefinition14, PadicHua.ComparatorTargets.finiteHuaProbability, PadicHua.ComparatorTargets.finiteHuaFullRank, PadicHua.ComparatorTargets.finiteHuaInvariant, PadicHua.ComparatorTargets.singularStrataMeasurable, PadicHua.ComparatorTargets.finiteSingularLaw31, PadicHua.ComparatorTargets.finiteHuaConsistency, PadicHua.ComparatorTargets.infiniteHuaExistsUnique, PadicHua.ComparatorTargets.infiniteHuaInvariant, PadicHua.ComparatorTargets.ergodicSeriesConverges, PadicHua.ComparatorTargets.ergodicLawMeasurable, PadicHua.ComparatorTargets.classification, PadicHua.ComparatorTargets.decompositionExistsUnique, PadicHua.ComparatorTargets.invariantDecompositionExistsUnique, PadicHua.ComparatorTargets.asymptoticDecomposition, PadicHua.ComparatorTargets.markovNormalizations, PadicHua.ComparatorTargets.markovCylinderLaw, PadicHua.ComparatorTargets.partitionNormalization, PadicHua.ComparatorTargets.theorem18, PadicHua.ComparatorTargets.fulmanIdentification, PadicHua.ComparatorTargets.hallLittlewoodIdentification, PadicHua.ComparatorTargets.lemma32PartitionIdentity, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from PadicComparator.Solution
+Running lean4lean kernel on solution
+checked 55073 declarations
+lean4lean kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

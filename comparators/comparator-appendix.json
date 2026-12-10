@@ -1,0 +1,36 @@
+{
+  "challenge_module": "PadicComparator.Appendix.Challenge",
+  "solution_module": "PadicComparator.Appendix.Solution",
+  "theorem_names": [
+    "PadicHua.ComparatorTargets.bottomSpectrumNull",
+    "PadicHua.ComparatorTargets.signedSpectrumWeight",
+    "PadicHua.ComparatorTargets.jointFiniteHistories",
+    "PadicHua.ComparatorTargets.nonnegativeStartFactor",
+    "PadicHua.ComparatorTargets.nonpositiveStartFactor",
+    "PadicHua.ComparatorTargets.positiveColumnsStable",
+    "PadicHua.ComparatorTargets.positiveMultiplicitiesStable",
+    "PadicHua.ComparatorTargets.fixedOrbitalLimit",
+    "PadicHua.ComparatorTargets.regularSupport",
+    "PadicHua.ComparatorTargets.limitingSpectrumPushforward",
+    "PadicHua.ComparatorTargets.check_integerSpectrum_positive_weighted_multiplicity",
+    "PadicHua.ComparatorTargets.check_integerSpectrum_negative_weighted_multiplicity",
+    "PadicHua.ComparatorTargets.check_integerSpectrum_positive_mass_signed",
+    "PadicHua.ComparatorTargets.positiveCountWeakLimit",
+    "PadicHua.ComparatorTargets.indecomposability"
+  ],
+  "definition_names": [
+    "PadicHua.ComparatorTargets.checked_finiteJointColumnInitialWeight",
+    "PadicHua.ComparatorTargets.checked_finiteJointSourcePiWeight"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "lean4lean": [
+      "lean4lean",
+      "--import"
+    ]
+  }
+}

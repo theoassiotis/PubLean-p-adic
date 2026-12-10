@@ -1,0 +1,48 @@
+{
+  "challenge_module": "PadicComparator.Challenge",
+  "solution_module": "PadicComparator.Solution",
+  "theorem_names": [
+    "PadicHua.ComparatorTargets.normConvention",
+    "PadicHua.ComparatorTargets.additiveHaarNormalization",
+    "PadicHua.ComparatorTargets.integerHaarCompatibility",
+    "PadicHua.ComparatorTargets.multiplicativeHaarNormalization",
+    "PadicHua.ComparatorTargets.multiplicativeHaarInvariant",
+    "PadicHua.ComparatorTargets.tailExponentIsLimit",
+    "PadicHua.ComparatorTargets.pochhammerConvergesPositive",
+    "PadicHua.ComparatorTargets.partitionCoding",
+    "PadicHua.ComparatorTargets.singularNumbersExistUnique",
+    "PadicHua.ComparatorTargets.gammaMatchesDefinition14",
+    "PadicHua.ComparatorTargets.finiteHuaProbability",
+    "PadicHua.ComparatorTargets.finiteHuaFullRank",
+    "PadicHua.ComparatorTargets.finiteHuaInvariant",
+    "PadicHua.ComparatorTargets.singularStrataMeasurable",
+    "PadicHua.ComparatorTargets.finiteSingularLaw31",
+    "PadicHua.ComparatorTargets.finiteHuaConsistency",
+    "PadicHua.ComparatorTargets.infiniteHuaExistsUnique",
+    "PadicHua.ComparatorTargets.infiniteHuaInvariant",
+    "PadicHua.ComparatorTargets.ergodicSeriesConverges",
+    "PadicHua.ComparatorTargets.ergodicLawMeasurable",
+    "PadicHua.ComparatorTargets.classification",
+    "PadicHua.ComparatorTargets.decompositionExistsUnique",
+    "PadicHua.ComparatorTargets.invariantDecompositionExistsUnique",
+    "PadicHua.ComparatorTargets.asymptoticDecomposition",
+    "PadicHua.ComparatorTargets.markovNormalizations",
+    "PadicHua.ComparatorTargets.markovCylinderLaw",
+    "PadicHua.ComparatorTargets.partitionNormalization",
+    "PadicHua.ComparatorTargets.theorem18",
+    "PadicHua.ComparatorTargets.fulmanIdentification",
+    "PadicHua.ComparatorTargets.hallLittlewoodIdentification",
+    "PadicHua.ComparatorTargets.lemma32PartitionIdentity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "lean4lean": [
+      "lean4lean",
+      "--import"
+    ]
+  }
+}
