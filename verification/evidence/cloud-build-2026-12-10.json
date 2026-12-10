@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-10",
+  "source_commit": "8fa8434a78727f8d4c72388caeb496ffa0b3111e",
+  "initial_source_commit": "3d5e96c040397468059bceb12fdef611ac508d04",
+  "environment": {
+    "os": "Debian GNU/Linux 13 (trixie)",
+    "architecture": "x86_64",
+    "kernel": "6.18.64",
+    "lean": "4.35.0",
+    "compiler": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "parallelism": 2
+  },
+  "mathematical_source_sha256": "b735cbe5a0fbf105adaa2caebd320efdb280c929e148326bdb776bd828468449",
+  "setup": {
+    "project_build_directory_initially_absent": true,
+    "public_dependency_artifacts": "Isolated copies of standard public dependency caches; all nine source commits and tracked cleanliness verified.",
+    "private_companions_or_project_artifacts_used": false
+  },
+  "commands": [
+    {
+      "command": "bash scripts/verify.sh",
+      "source_commit": "3d5e96c040397468059bceb12fdef611ac508d04",
+      "exit": 1,
+      "default_build_exit": 0,
+      "default_build_jobs": 3427,
+      "failure": "Statement consumer dependencies were not built before importing PadicComparator."
+    },
+    {
+      "command": "bash scripts/verify.sh",
+      "source_commit": "8fa8434a78727f8d4c72388caeb496ffa0b3111e",
+      "exit": 0,
+      "default_build_jobs": 3427,
+      "statement_dependency_build_jobs": 3429,
+      "required_comparator_axiom_reports": 46,
+      "total_axiom_reports": 229
+    },
+    {
+      "command": [
+        "lake",
+        "build",
+        "LeanPadic.Corner.RadialCheck",
+        "LeanPadic.Corner.RadialWeightsCheck",
+        "LeanPadic.Infinite.BlockSwapCheck",
+        "LeanPadic.Infinite.ClassificationTopologyCheck",
+        "LeanPadic.Infinite.FiniteTailContinuityCheck",
+        "LeanPadic.Infinite.HaarFramesCheck",
+        "LeanPadic.Infinite.IndecomposableCheck",
+        "LeanPadic.Infinite.ParameterCompactnessCheck",
+        "LeanPadic.Infinite.ParameterContinuityCheck",
+        "LeanPadic.Infinite.PositiveSpectrumCheck",
+        "LeanPadic.Infinite.TailSpectrumCheck",
+        "LeanPadic.Infinite.ThresholdBoundaryCheck",
+        "LeanPadic.Infinite.ThresholdSpectrumCheck",
+        "LeanPadic.Infinite.TransposeCheck"
+      ],
+      "source_commit": "8fa8434a78727f8d4c72388caeb496ffa0b3111e",
+      "exit": 0
+    }
+  ],
+  "compiled_owned_library_and_solution_modules": 168,
+  "consumer": "verification/Check.lean compiled successfully by lake env lean",
+  "intentionally_uncompiled_sources": [
+    "comparators/PadicComparator/Challenge.lean",
+    "comparators/PadicComparator/Appendix/Challenge.lean"
+  ],
+  "changes_from_review": [
+    "scripts/verify.sh explicitly builds the three consumer dependency modules before running verification/Check.lean.",
+    "Verification report, source-bound build evidence and file inventory updated."
+  ],
+  "historical_evidence": "Preserved byte for byte; no comparator, independent kernel or export replay run on this date.",
+  "logs": {
+    "cloud-initial-2026-12-10.txt": {
+      "original_sha256": "a571040693569bd6c92021b4620d19b5ad0fca782b338f36351e62fdfec4b535",
+      "published_sha256": "2e5003b944cb41b1e594ada716884bbfc2095a5de8ef667bb9a9d1040f5f777e",
+      "transformation": "Absolute checkout/toolchain prefixes replaced with <checkout>/<lean>; all outcomes retained."
+    },
+    "cloud-verification-2026-12-10.txt": {
+      "original_sha256": "a4d44921edfc5ef937ad3e872fa975eb6c5f585bd883687649758f80fc80e4bc",
+      "published_sha256": "a4d44921edfc5ef937ad3e872fa975eb6c5f585bd883687649758f80fc80e4bc",
+      "transformation": "verbatim"
+    },
+    "cloud-additional-2026-12-10.txt": {
+      "original_sha256": "1f7f8babe98f7441f1ed02e664d8e34ab8bcc58dc0ea8b8d6f30c9ba9b4104b6",
+      "published_sha256": "1f7f8babe98f7441f1ed02e664d8e34ab8bcc58dc0ea8b8d6f30c9ba9b4104b6",
+      "transformation": "verbatim"
+    }
+  }
+}

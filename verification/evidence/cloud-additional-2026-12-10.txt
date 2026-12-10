@@ -1,0 +1,167 @@
+Command: lake build LeanPadic.Corner.RadialCheck LeanPadic.Corner.RadialWeightsCheck LeanPadic.Infinite.BlockSwapCheck LeanPadic.Infinite.ClassificationTopologyCheck LeanPadic.Infinite.FiniteTailContinuityCheck LeanPadic.Infinite.HaarFramesCheck LeanPadic.Infinite.IndecomposableCheck LeanPadic.Infinite.ParameterCompactnessCheck LeanPadic.Infinite.ParameterContinuityCheck LeanPadic.Infinite.PositiveSpectrumCheck LeanPadic.Infinite.TailSpectrumCheck LeanPadic.Infinite.ThresholdBoundaryCheck LeanPadic.Infinite.ThresholdSpectrumCheck LeanPadic.Infinite.TransposeCheck
+ℹ [3231/3331] Built LeanPadic.Corner.RadialCheck (5.2s)
+info: LeanPadic/Corner/RadialCheck.lean:2:0: 'PadicHua.radial_lintegral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Corner/RadialCheck.lean:3:0: 'PadicHua.pi_scalarHaar_norm_le_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Corner/RadialCheck.lean:4:0: PadicHua.radial_lintegral_eq (p : ℕ) [Fact (Nat.Prime p)] (m : ℕ) (t : ℝ) (ht : ↑m < t) :
+  (∫⁻ (x : Fin m → ℚ_[p]), ENNReal.ofReal (max 1 ‖x‖ ^ (-t)) ∂MeasureTheory.Measure.pi fun x => PadicHua.scalarHaar p) =
+    ENNReal.ofReal ((1 - ↑p ^ (-t)) / (1 - ↑p ^ (↑m - t)))
+ℹ [3232/3331] Built LeanPadic.Corner.RadialWeightsCheck (5.2s)
+info: LeanPadic/Corner/RadialWeightsCheck.lean:2:0: 'PadicHua.pi_scalarHaar_map_inv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Corner/RadialWeightsCheck.lean:3:0: 'PadicHua.inv_mul_radial_lintegral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Corner/RadialWeightsCheck.lean:4:0: 'PadicHua.weighted_radial_lintegral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Corner/RadialWeightsCheck.lean:5:0: PadicHua.weighted_radial_lintegral_eq (p : ℕ) [Fact (Nat.Prime p)] (m : ℕ) (t : ℝ) (ht : ↑m < t) (a : Fin m → ℚ_[p])
+  (ha : ∀ (i : Fin m), a i ≠ 0) :
+  (∫⁻ (x : Fin m → ℚ_[p]),
+      ENNReal.ofReal (max 1 ‖fun i => x i / a i‖ ^ (-t)) ∂MeasureTheory.Measure.pi fun x => PadicHua.scalarHaar p) =
+    ENNReal.ofReal (∏ i, ‖a i‖) * ENNReal.ofReal ((1 - ↑p ^ (-t)) / (1 - ↑p ^ (↑m - t)))
+ℹ [3399/3406] Built LeanPadic.Infinite.BlockSwapCheck (2.1s)
+info: LeanPadic/Infinite/BlockSwapCheck.lean:2:0: 'PadicHua.exists_blockSwapNoiseIndex_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/BlockSwapCheck.lean:3:0: 'PadicHua.randomEntry_blockSwapNoise_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/BlockSwapCheck.lean:4:0: 'PadicHua.invariant_event_blockSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/BlockSwapCheck.lean:5:0: PadicHua.invariant_event_blockSwap (p : ℕ) [Fact (Nat.Prime p)] (k : PadicHua.Delta) (A : Set (PadicHua.InfMat p))
+  (hA : ∀ (N : ℕ) (B C : PadicHua.IntegralGL p N), PadicHua.action p B C ⁻¹' A = A) (F : Finset PadicHua.NoiseIndex) :
+  ∃ σ,
+    Disjoint (↑F) (⇑σ '' ↑F) ∧
+      MeasureTheory.MeasurePreserving (fun ω i => ω (σ i)) (PadicHua.noiseLaw p) (PadicHua.noiseLaw p) ∧
+        (fun ω i => ω (σ i)) ⁻¹' PadicHua.randomEntry p k ⁻¹' A = PadicHua.randomEntry p k ⁻¹' A
+ℹ [3403/3406] Built LeanPadic.Infinite.FiniteTailContinuityCheck (2.4s)
+info: LeanPadic/Infinite/FiniteTailContinuityCheck.lean:2:0: 'PadicHua.rankOneNoiseBlock_indep_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/FiniteTailContinuityCheck.lean:3:0: 'PadicHua.noiseLaw_map_rankOneNoiseBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/FiniteTailContinuityCheck.lean:4:0: 'PadicHua.randomEntry_split_equal_coefficient_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/FiniteTailContinuityCheck.lean:5:0: 'PadicHua.eventually_ergodicLaw_corner_uniform_event_finite_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanPadic/Infinite/FiniteTailContinuityCheck.lean:6:0: 'PadicHua.tendsto_ergodicLaw_of_finite_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/FiniteTailContinuityCheck.lean:7:0: 'PadicHua.continuous_ergodicLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/FiniteTailContinuityCheck.lean:8:0: PadicHua.continuous_ergodicLaw (p : ℕ) [Fact (Nat.Prime p)] : Continuous fun k => ⟨PadicHua.ergodicLaw p k, ⋯⟩
+ℹ [3404/3421] Built LeanPadic.Infinite.HaarFramesCheck (2.5s)
+info: LeanPadic/Infinite/HaarFramesCheck.lean:2:0: 'PadicHua.ae_eventually_unit_X_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/HaarFramesCheck.lean:3:0: 'PadicHua.ae_eventually_unit_Y_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/HaarFramesCheck.lean:4:0: 'PadicHua.ae_eventually_unit_XY_frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/HaarFramesCheck.lean:5:0: PadicHua.ae_eventually_unit_X_frame (p : ℕ) [Fact (Nat.Prime p)] (r : ℕ) :
+  ∀ᵐ (ω : PadicHua.Noise p) ∂PadicHua.noiseLaw p,
+    ∃ N0, ∀ (N : ℕ), N0 ≤ N → ∃ f, IsUnit (Matrix.of fun a b => ω (0, ↑b, ↑(f a)))
+info: LeanPadic/Infinite/HaarFramesCheck.lean:6:0: PadicHua.ae_eventually_unit_XY_frames (p : ℕ) [Fact (Nat.Prime p)] (r : ℕ) :
+  ∀ᵐ (ω : PadicHua.Noise p) ∂PadicHua.noiseLaw p,
+    ∃ N0,
+      ∀ (N : ℕ),
+        N0 ≤ N →
+          (∃ f, IsUnit (Matrix.of fun a b => ω (0, ↑b, ↑(f a)))) ∧ ∃ g, IsUnit (Matrix.of fun a b => ω (1, ↑b, ↑(g a)))
+ℹ [3412/3422] Built LeanPadic.Infinite.ClassificationTopologyCheck (2.6s)
+info: LeanPadic/Infinite/ClassificationTopologyCheck.lean:2:0: 'PadicHua.tendsto_parameter_of_tendsto_ergodicLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ClassificationTopologyCheck.lean:3:0: 'PadicHua.isEmbedding_ergodicLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ClassificationTopologyCheck.lean:4:0: 'PadicHua.isClosed_range_ergodicLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ClassificationTopologyCheck.lean:5:0: 'PadicHua.isClosedEmbedding_ergodicLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ClassificationTopologyCheck.lean:6:0: PadicHua.isEmbedding_ergodicLaw (p : ℕ) [Fact (Nat.Prime p)] :
+  Topology.IsEmbedding fun k => ⟨PadicHua.ergodicLaw p k, ⋯⟩
+ℹ [3415/3423] Built LeanPadic.Infinite.ParameterCompactnessCheck (2.2s)
+info: LeanPadic/Infinite/ParameterCompactnessCheck.lean:2:0: 'PadicHua.isCompact_parameterTopSublevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ParameterCompactnessCheck.lean:3:0: 'PadicHua.isClosedEmbedding_ergodicLaw_parameterTopSublevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ParameterCompactnessCheck.lean:4:0: 'PadicHua.tendsto_parameter_of_tendsto_ergodicLaw_of_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ParameterCompactnessCheck.lean:5:0: PadicHua.tendsto_parameter_of_tendsto_ergodicLaw_of_eventually_bounded (p : ℕ) [Fact (Nat.Prime p)]
+  (K : ℕ → PadicHua.Delta) (k : PadicHua.Delta) (hbound : ∃ b, ∀ᶠ (n : ℕ) in Filter.atTop, ↑(K n) 0 ≤ ↑b)
+  (hlaw : Filter.Tendsto (fun n => ⟨PadicHua.ergodicLaw p (K n), ⋯⟩) Filter.atTop (nhds ⟨PadicHua.ergodicLaw p k, ⋯⟩)) :
+  Filter.Tendsto K Filter.atTop (nhds k)
+ℹ [3417/3424] Built LeanPadic.Infinite.ParameterContinuityCheck (2.3s)
+info: LeanPadic/Infinite/ParameterContinuityCheck.lean:2:0: 'PadicHua.tendsto_randomEntry_of_tail_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ParameterContinuityCheck.lean:3:0: 'PadicHua.tendsto_ergodicLaw_of_tail_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ParameterContinuityCheck.lean:4:0: 'PadicHua.continuousAt_ergodicLaw_of_tail_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ParameterContinuityCheck.lean:5:0: PadicHua.tendsto_randomEntry_of_tail_bot (p : ℕ) [Fact (Nat.Prime p)] (K : ℕ → PadicHua.Delta) (k : PadicHua.Delta)
+  (hK : Filter.Tendsto K Filter.atTop (nhds k)) (hk : PadicHua.tailExponent k = ⊥) (ω : PadicHua.Noise p) :
+  Filter.Tendsto (fun n => PadicHua.randomEntry p (K n) ω) Filter.atTop (nhds (PadicHua.randomEntry p k ω))
+info: LeanPadic/Infinite/ParameterContinuityCheck.lean:6:0: PadicHua.continuousAt_ergodicLaw_of_tail_bot (p : ℕ) [Fact (Nat.Prime p)] (k : PadicHua.Delta)
+  (hk : PadicHua.tailExponent k = ⊥) : ContinuousAt (fun l => ⟨PadicHua.ergodicLaw p l, ⋯⟩) k
+ℹ [3419/3425] Built LeanPadic.Infinite.PositiveSpectrumCheck (2.4s)
+info: LeanPadic/Infinite/PositiveSpectrumCheck.lean:2:0: 'PadicHua.randomEntry_partitionParameter_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/PositiveSpectrumCheck.lean:3:0: 'PadicHua.positiveSpectrum_energy_eq_of_frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/PositiveSpectrumCheck.lean:4:0: 'PadicHua.ae_eventually_positiveSpectrum_tailCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/PositiveSpectrumCheck.lean:5:0: PadicHua.ae_eventually_positiveSpectrum_tailCount (p : ℕ) [Fact (Nat.Prime p)] (lam : PadicHua.Partition) :
+  ∀ᵐ (ω : PadicHua.Noise p) ∂PadicHua.noiseLaw p,
+    ∃ N0,
+      ∀ (N : ℕ),
+        N0 ≤ N →
+          ∀ (m : ℕ),
+            PadicHua.spectrumTailCount
+                (PadicHua.singularNumbers p N
+                  (PadicHua.corner p N (PadicHua.randomEntry p (PadicHua.partitionParameter lam) ω)))
+                ↑m =
+              PadicHua.columnLength lam m
+ℹ [3422/3426] Built LeanPadic.Infinite.TailSpectrumCheck (2.4s)
+info: LeanPadic/Infinite/TailSpectrumCheck.lean:2:0: 'PadicHua.continuous_randomEntry_of_finite_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/TailSpectrumCheck.lean:3:0: 'PadicHua.spectrumTailCount_eq_dim_of_scaled_near_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/TailSpectrumCheck.lean:4:0: 'PadicHua.ae_tailUnitMinorEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/TailSpectrumCheck.lean:5:0: 'PadicHua.ae_all_eventually_spectrumTailCount_ge_finite_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/TailSpectrumCheck.lean:6:0: PadicHua.ae_all_eventually_spectrumTailCount_ge_finite_tail (p : ℕ) [Fact (Nat.Prime p)] (k : PadicHua.Delta) (c : ℤ)
+  (hc : PadicHua.tailExponent k = ↑c) :
+  ∀ᵐ (ω : PadicHua.Noise p) ∂PadicHua.noiseLaw p,
+    ∀ (L : ℕ),
+      ∃ N0,
+        ∀ (N : ℕ),
+          N0 ≤ N →
+            L ≤
+              PadicHua.spectrumTailCount
+                (PadicHua.singularNumbers p N (PadicHua.corner p N (PadicHua.randomEntry p k ω))) (c - 1)
+ℹ [3423/3426] Built LeanPadic.Infinite.ThresholdBoundaryCheck (2.4s)
+info: LeanPadic/Infinite/ThresholdBoundaryCheck.lean:2:0: 'PadicHua.ae_eventually_spectrumTailCount_eq_threshold_of_tail_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanPadic/Infinite/ThresholdBoundaryCheck.lean:3:0: 'PadicHua.ae_all_eventually_spectrumTailCount_eq_threshold_of_tail_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanPadic/Infinite/ThresholdBoundaryCheck.lean:4:0: PadicHua.ae_all_eventually_spectrumTailCount_eq_threshold_of_tail_le (p : ℕ) [Fact (Nat.Prime p)] (k : PadicHua.Delta) :
+  ∀ᵐ (ω : PadicHua.Noise p) ∂PadicHua.noiseLaw p,
+    ∀ (m : ℤ),
+      PadicHua.tailExponent k ≤ ↑m →
+        ∃ N0,
+          ∀ (N : ℕ),
+            N0 ≤ N →
+              PadicHua.spectrumTailCount
+                  (PadicHua.singularNumbers p N (PadicHua.corner p N (PadicHua.randomEntry p k ω))) m =
+                {n | ↑m < ↑k n}.ncard
+info: LeanPadic/Infinite/ThresholdBoundaryCheck.lean:5:0: PadicHua.finite_spectrum_threshold_of_tail_le (k : PadicHua.Delta) (m : ℤ) (hm : PadicHua.tailExponent k ≤ ↑m) :
+  {n | ↑m < ↑k n}.Finite
+ℹ [3424/3426] Built LeanPadic.Infinite.ThresholdSpectrumCheck (2.1s)
+info: LeanPadic/Infinite/ThresholdSpectrumCheck.lean:2:0: 'PadicHua.randomEntry_threshold_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ThresholdSpectrumCheck.lean:3:0: 'PadicHua.norm_thresholdRemainder_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ThresholdSpectrumCheck.lean:4:0: 'PadicHua.ae_eventually_spectrumTailCount_eq_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ThresholdSpectrumCheck.lean:5:0: 'PadicHua.ae_all_eventually_spectrumTailCount_eq_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/ThresholdSpectrumCheck.lean:6:0: PadicHua.ae_eventually_spectrumTailCount_eq_threshold (p : ℕ) [Fact (Nat.Prime p)] (k : PadicHua.Delta) (m : ℤ)
+  (hm : PadicHua.tailExponent k < ↑m) :
+  ∀ᵐ (ω : PadicHua.Noise p) ∂PadicHua.noiseLaw p,
+    ∃ N0,
+      ∀ (N : ℕ),
+        N0 ≤ N →
+          PadicHua.spectrumTailCount (PadicHua.singularNumbers p N (PadicHua.corner p N (PadicHua.randomEntry p k ω)))
+              m =
+            {n | ↑m < ↑k n}.ncard
+ℹ [3425/3426] Built LeanPadic.Infinite.TransposeCheck (2.0s)
+info: LeanPadic/Infinite/TransposeCheck.lean:2:0: 'PadicHua.ergodicLaw_map_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/TransposeCheck.lean:3:0: 'PadicHua.isInvariant_of_transpose_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/TransposeCheck.lean:4:0: PadicHua.ergodicLaw_map_transpose (p : ℕ) [Fact (Nat.Prime p)] (k : PadicHua.Delta) :
+  MeasureTheory.Measure.map (PadicHua.infMatTranspose p) (PadicHua.ergodicLaw p k) = PadicHua.ergodicLaw p k
+info: LeanPadic/Infinite/TransposeCheck.lean:5:0: PadicHua.isInvariant_of_transpose_left (p : ℕ) [Fact (Nat.Prime p)] (μ : MeasureTheory.Measure (PadicHua.InfMat p))
+  (hT : MeasureTheory.Measure.map (PadicHua.infMatTranspose p) μ = μ)
+  (hL : ∀ (N : ℕ) (B : PadicHua.IntegralGL p N), MeasureTheory.Measure.map (PadicHua.leftAction p B) μ = μ) :
+  PadicHua.IsInvariant p μ
+ℹ [3426/3426] Built LeanPadic.Infinite.IndecomposableCheck (2.3s)
+info: LeanPadic/Infinite/IndecomposableCheck.lean:2:0: def PadicHua.IsIndecomposable : (p : ℕ) →
+  [inst : Fact (Nat.Prime p)] → MeasureTheory.Measure (PadicHua.InfMat p) → Prop :=
+fun p [Fact (Nat.Prime p)] μ =>
+  MeasureTheory.IsProbabilityMeasure μ ∧
+    PadicHua.IsInvariant p μ ∧
+      ∀ (t : ℝ),
+        0 < t →
+          t < 1 →
+            ∀ (μ1 μ2 : MeasureTheory.Measure (PadicHua.InfMat p)),
+              MeasureTheory.IsProbabilityMeasure μ1 →
+                PadicHua.IsInvariant p μ1 →
+                  MeasureTheory.IsProbabilityMeasure μ2 →
+                    PadicHua.IsInvariant p μ2 →
+                      μ = ENNReal.ofReal t • μ1 + ENNReal.ofReal (1 - t) • μ2 → μ1 = μ ∧ μ2 = μ
+info: LeanPadic/Infinite/IndecomposableCheck.lean:3:0: 'PadicHua.invariant_event_real_convex_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/IndecomposableCheck.lean:4:0: 'PadicHua.IsErgodic.isIndecomposable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/IndecomposableCheck.lean:5:0: 'PadicHua.IsIndecomposable.isErgodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/IndecomposableCheck.lean:6:0: 'PadicHua.isErgodic_iff_isIndecomposable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanPadic/Infinite/IndecomposableCheck.lean:7:0: PadicHua.isErgodic_iff_isIndecomposable (p : ℕ) [Fact (Nat.Prime p)] (μ : MeasureTheory.Measure (PadicHua.InfMat p)) :
+  PadicHua.IsErgodic p μ ↔ PadicHua.IsIndecomposable p μ
+Build completed successfully (3426 jobs).
